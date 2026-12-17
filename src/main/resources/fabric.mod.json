@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "skywarp_cn",
+  "version": "${version}",
+  "name": "SkyWarp CN - SkyBlock Travel",
+  "description": "Chinese / English travel interface for Hypixel SkyBlock with favorites, custom ordering and unlock information.",
+  "authors": [
+    "SkyWarp CN"
+  ],
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "io.aster.skywarp.SkyWarpClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "=26.1.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  },
+  "icon": "assets/skywarp_cn/icon.png"
+}
