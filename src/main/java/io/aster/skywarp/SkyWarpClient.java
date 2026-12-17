@@ -62,8 +62,8 @@ public final class SkyWarpClient implements ClientModInitializer {
                         client.player.getX(), client.player.getY(), client.player.getZ(), timeMs()), client);
             }
             while (open.consumeClick()) {
-                if (client.player != null && client.screen instanceof WarpScreen == false) {
-                    client.setScreen(new WarpScreen());
+                if (client.player != null && client.gui.screen() instanceof WarpScreen == false) {
+                    client.gui.setScreen(new WarpScreen());
                 }
             }
         });

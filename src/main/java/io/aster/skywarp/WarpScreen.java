@@ -626,7 +626,7 @@ public final class WarpScreen extends Screen {
 
         if (hit(mx, my, translationButtonX(), footerTop + 6, translationButtonWidth(), 24)) {
             dropdownOpen = false;
-            if (minecraft != null) minecraft.setScreen(new TranslationScreen(this));
+            if (minecraft != null) minecraft.gui.setScreen(new TranslationScreen(this));
             return true;
         }
         if (hit(mx, my, editButtonX(), footerTop + 6, editButtonWidth(), 24)) {
@@ -781,7 +781,7 @@ public final class WarpScreen extends Screen {
         if (d == null || minecraft == null || minecraft.player == null) return;
         WarpState.Availability status = state.get(d).availability;
         if (!canWarp(status)) return;
-        if (minecraft.getConnection() == null || minecraft.isSingleplayer()) {
+        if (minecraft.getConnection() == null || minecraft.isLocalServer()) {
             minecraft.player.sendSystemMessage(Component.literal("[SkyWarp] 只能在多人游戏中使用传送。"));
             return;
         }

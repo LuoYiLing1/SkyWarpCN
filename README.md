@@ -1,6 +1,6 @@
 ### 概述
 
-SkyWarp CN 是面向 Hypixel SkyBlock 的客户端界面模组，适用于 Minecraft 26.1.2 与 Fabric。界面汇总 48 个传送地点，显示中文地名、英文原名、`/warp` 指令、卷轴获取方式与解锁条件，可直接发起传送，并支持收藏、筛选、排序与游戏内修改译名。
+SkyWarp CN 是面向 Hypixel SkyBlock 的客户端界面模组，适用于 Minecraft 26.2 与 Fabric。界面汇总 48 个传送地点，显示中文地名、英文原名、`/warp` 指令、卷轴获取方式与解锁条件，可直接发起传送，并支持收藏、筛选、排序与游戏内修改译名。
 
 ### 主要功能
 
@@ -41,7 +41,7 @@ SkyWarp CN 是面向 Hypixel SkyBlock 的客户端界面模组，适用于 Minec
 
 ### 运行环境
 
-Minecraft 26.1.2、Fabric Loader 0.20.1 及以上、Fabric API 0.155.3+26.1.2、Java 25。仅需客户端安装。
+Minecraft 26.2、Fabric Loader 0.20.1 及以上、Fabric API 0.161.1+26.2、Java 25。仅需客户端安装。
 
 
 ### 注意事项
@@ -49,5 +49,9 @@ Minecraft 26.1.2、Fabric Loader 0.20.1 及以上、Fabric API 0.155.3+26.1.2、
 - 传送仅在 Hypixel SkyBlock 可用。需服务器地址为 `hypixel.net` 或其子域，或计分板标题含 SkyBlock；不满足时取消传送并提示。
 - 单人游戏可浏览地点资料，但无法传送。
 - 地点资料依据 Hypixel SkyBlock Wiki 整理，服务器更新后可能变化。
-- 荒野、绯红镇、龙尾城在 1.0.10 版本无法获取卷轴，标记为不可用。
+- 荒野、绯红镇、龙尾城在 1.0.10+mc26.2.fix2 版本无法获取卷轴，标记为不可用。
 - 嘉年华与杰瑞冬日工坊仅在对应活动期间开放。
+
+### 版本
+
+当前版本为 1.0.10+mc26.2.fix2。自 Minecraft 26.2 起，`Minecraft` 不再直接持有当前界面，相关接口迁移到 `Minecraft.gui`：读取界面改用 `client.gui.screen()`，切换界面改用 `client.gui.setScreen(...)`，单人判断方法由 `isSingleplayer()` 改名为 `isLocalServer()`。本版本仅调整这三处调用与依赖版本，功能与 1.0.10 一致。
