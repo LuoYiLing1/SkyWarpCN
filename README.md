@@ -43,7 +43,6 @@ SkyWarp CN 是面向 Hypixel SkyBlock 的客户端界面模组，适用于 Minec
 
 Minecraft 26.1.2、Fabric Loader 0.20.1 及以上、Fabric API 0.155.3+26.1.2、Java 25。仅需客户端安装。
 
-将 JAR 放入 `mods` 目录。更换版本时先删除旧 JAR，不要同时保留多个版本，也不要安装 `sources` 包。
 
 ### 注意事项
 
