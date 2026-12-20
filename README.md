@@ -43,15 +43,34 @@ SkyWarp CN 是面向 Hypixel SkyBlock 的客户端界面模组，适用于 Minec
 
 Minecraft 26.2、Fabric Loader 0.20.1 及以上、Fabric API 0.161.1+26.2、Java 25。仅需客户端安装。
 
+### 构建
+
+需要 JDK 25 与 Gradle 9.7.1：
+
+```powershell
+gradle --no-daemon build
+```
+
+产物位于 `build/libs/skywarp-cn-<版本>.jar`。安装时只取这个 JAR，不要使用文件名带 `sources` 的源码包。
+
+如果构建在配置阶段报 `Failed to calculate the value of extension 'loom' property 'minecraftJarConfiguration'`，说明当前网络无法访问 `piston-meta.mojang.com`（该域名在部分网络下 TLS 握手会被中断）。可用附带脚本绕过：它从 `launchermeta.mojang.com` 取同一份版本清单，把主机名替换为可访问的地址后交给 Loom 读取，再执行构建。脚本只写临时文件，不修改仓库内容。
+
+```powershell
+pwsh -File tools/build-via-mirror.ps1
+```
 
 ### 注意事项
 
 - 传送仅在 Hypixel SkyBlock 可用。需服务器地址为 `hypixel.net` 或其子域，或计分板标题含 SkyBlock；不满足时取消传送并提示。
 - 单人游戏可浏览地点资料，但无法传送。
 - 地点资料依据 Hypixel SkyBlock Wiki 整理，服务器更新后可能变化。
-- 荒野、绯红镇、龙尾城在 1.0.10+mc26.2.fix2 版本无法获取卷轴，标记为不可用。
+- 荒野、绯红镇、龙尾城在 1.0.10+mc26.2.fix3 版本无法获取卷轴，标记为不可用。
 - 嘉年华与杰瑞冬日工坊仅在对应活动期间开放。
 
 ### 版本
 
-当前版本为 1.0.10+mc26.2.fix2。自 Minecraft 26.2 起，`Minecraft` 不再直接持有当前界面，相关接口迁移到 `Minecraft.gui`：读取界面改用 `client.gui.screen()`，切换界面改用 `client.gui.setScreen(...)`，单人判断方法由 `isSingleplayer()` 改名为 `isLocalServer()`。本版本仅调整这三处调用与依赖版本，功能与 1.0.10 一致。
+当前版本为 1.0.10+mc26.2.fix3。
+
+相比 1.0.10+mc26.2.fix2，本版本按 Hypixel SkyBlock Wiki（2026-12-20 核对）更新了传送卷轴资料：新增灵魂洞穴、幽灵洞窟、不安洞穴三个地点；`/warp gold` 自 0.28 起改为传送到魔像熔炉，对应条目由 Gold Mine 改为 Golemforge；嚎叫洞穴由 Epic 降为 Rare，掉落来源改为狼群之灵；深层洞穴改为深层洞穴章节第 1 章奖励。地点总数由 48 增至 51。
+
+自 Minecraft 26.2 起，`Minecraft` 不再直接持有当前界面，相关接口迁移到 `Minecraft.gui`：读取界面改用 `client.gui.screen()`，切换界面改用 `client.gui.setScreen(...)`，单人判断方法由 `isSingleplayer()` 改名为 `isLocalServer()`。
