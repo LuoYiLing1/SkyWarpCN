@@ -28,7 +28,7 @@ public final class EditableTranslationsSmokeTest {
         check(!ChineseTerminology.effective().containsKey("Brand-New Material"), "removed custom key");
         ChineseTerminology.resetTranslation("Heart of the Mountain");
         check("山之心".equals(ChineseTerminology.translationFor("Heart of the Mountain")), "reset builtin");
-        check(DestinationCatalog.ALL.size() == 48, "48 destination entries retained");
+        check(DestinationCatalog.ALL.size() == 51, "51 destination entries retained");
         System.out.println("EditableTranslationsSmokeTest PASS");
     }
 }

@@ -102,6 +102,9 @@ public final class ChineseTerminology {
         put(english, "Soul of the Alpha", "阿尔法之魂");
         put(english, "Howling Spirit", "嚎叫之灵");
         put(english, "Pack Spirit", "狼群之灵");
+        put(english, "Wild Spirit", "荒野之灵");
+        put(english, "Restless Spirit", "不安之灵");
+        put(english, "Poochtergeist", "恶犬幽魂");
         put(english, "Spider Tamer", "蜘蛛驯养师");
         put(english, "Unstable Dragon", "不稳定巨龙");
         put(english, "Broodmother", "育母蜘蛛");
@@ -130,6 +133,10 @@ public final class ChineseTerminology {
         put(english, "Backwater Bayou", "回水沼泽");
         put(english, "Moonglade Marsh", "月林沼泽");
         put(english, "Glowing Mushroom Cave", "发光蘑菇洞");
+        put(english, "Golemforge", "魔像熔炉");
+        put(english, "Soul Cave", "灵魂洞穴");
+        put(english, "Spirit Cave", "幽灵洞窟");
+        put(english, "Restless Cave", "不安洞穴");
         put(english, "Community Center", "社区中心");
         put(english, "Combat Settlement", "战斗聚居地");
         put(english, "Chivalrous Carnival", "骑士嘉年华");

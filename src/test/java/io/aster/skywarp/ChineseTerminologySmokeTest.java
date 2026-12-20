@@ -28,7 +28,7 @@ public final class ChineseTerminologySmokeTest {
     }
 
     public static void main(String[] args) {
-        if (DestinationCatalog.ALL.size() != 48 || DestinationGuides.size() != 48)
+        if (DestinationCatalog.ALL.size() != 51 || DestinationGuides.size() != 51)
             throw new AssertionError("Missing destinations/guides");
         var guide = DestinationGuides.get("forge");
         String obtaining = ChineseTerminology.localize(guide.obtaining());
@@ -65,7 +65,7 @@ public final class ChineseTerminologySmokeTest {
             if (!g.wikiUrl().startsWith("https://hypixelskyblock.minecraft.wiki/w/"))
                 throw new AssertionError("Wiki URL changed");
         }
-        if (total != 144) throw new AssertionError("Wrong total: " + total);
-        System.out.println("PASS: 48 locations, 144 guide fields, unchanged warp commands, translations and term hover.");
+        if (total != 153) throw new AssertionError("Wrong total: " + total);
+        System.out.println("PASS: 51 locations, 153 guide fields, unchanged warp commands, translations and term hover.");
     }
 }

@@ -8,7 +8,7 @@ import static io.aster.skywarp.Destination.Region.*;
 
 /**
  * Destinations and requirements are transcribed/summarized from the Hypixel SkyBlock Wiki's
- * Fast Travel and Travel Scrolls pages (checked 2026-11-22).
+ * Fast Travel and Travel Scrolls pages (checked 2026-12-20).
  * Officially available destinations can change when SkyBlock is updated.
  */
 public final class DestinationCatalog {
@@ -51,13 +51,16 @@ public final class DestinationCatalog {
         d("jungle", "丛林岛", "Jungle Island", FOREST, "warp jungle", "Joyful Viking 商人", "花费 70,000 Coins 购买史诗卷轴；需要 MVP+ 或以上。", true),
         free("moonglade", "月林沼泽", "Moonglade Marsh / Galatea", FOREST, "warp moonglade", "前往 Galatea / 月林沼泽后可按服务器规则使用传送。", false),
         d("murkwater", "浑水湖", "Murkwater Loch", FOREST, "warp murkwater", "合成", "红树林原木收集等级 I（Mangrove Log I），解锁并合成卷轴。", false),
-        d("howling", "嚎叫洞穴", "Howling Cave", FOREST, "warp howl", "Soul of the Alpha / Howling Spirit 掉落", "0.035% / 0.02% 概率掉落卷轴；需要 MVP+ 或以上。", true),
+        d("howling", "嚎叫洞穴", "Howling Cave", FOREST, "warp howl", "Pack Spirit 掉落", "0.025%（1/4000）概率掉落卷轴。", false),
+        d("soul", "灵魂洞穴", "Soul Cave", FOREST, "warp soul", "Howling Spirit 掉落", "0.025%（1/4000）概率掉落卷轴。", false),
+        d("spirit", "幽灵洞窟", "Spirit Cave", FOREST, "warp spirit", "Wild Spirit 掉落", "0.025%（1/4000）概率掉落卷轴。", false),
+        d("restless", "不安洞穴", "Restless Cave", FOREST, "warp restless", "Poochtergeist / Restless Spirit 掉落", "0.05% / 0.025% 概率掉落卷轴。", false),
         d("torrhus", "托鲁斯峡谷", "Torrhus Canyon", FOREST, "warp torrhus", "合成", "Helix Log 收集等级 I，解锁并合成卷轴。", false),
         d("springs", "托鲁斯温泉", "Torrhus Springs", FOREST, "warp springs", "合成", "Ruby Veilshroom 收集等级 I，解锁并合成卷轴。", false),
-        d("safari", "小动物游猎入口", "Critter Safari Entrance", FOREST, "warp safari", "托鲁斯峡谷章节", "完成 Torrhus Canyon Chapters 相关进度，获得卷轴。", false),
+        d("safari", "小动物游猎入口", "Critter Safari Entrance", FOREST, "warp safari", "托鲁斯峡谷章节", "完成 Torrhus Canyon Chapters 第 3 章获得卷轴。", false),
 
-        d("gold", "金矿", "Gold Mine", MINE, "warp gold", "合成", "煤炭收集等级 VI，解锁并合成卷轴。", false),
-        d("deep", "深层洞穴", "Deep Caverns", MINE, "warp deep", "合成", "红石收集等级 V，解锁并合成卷轴。", false),
+        d("golemforge", "魔像熔炉", "Golemforge", MINE, "warp golemforge", "魔像熔炉章节", "完成 Golemforge Chapters 第 1 章获得卷轴；已解锁后可在 Rusty 处以 10,000 金币重复购买。", false),
+        d("deep", "深层洞穴", "Deep Caverns", MINE, "warp deep", "深层洞穴章节", "完成 Deep Caverns Chapters 第 1 章获得卷轴。", false),
         d("mines", "矮人矿山", "Dwarven Mines", MINE, "warp mines", "委托里程碑 IV", "累计完成 250 次委托（Commission Milestone IV），领取卷轴奖励。", false),
         d("forge", "矮人锻造厂", "The Forge", MINE, "warp forge", "锻造", "锻造卷轴：80 Titanium、16 Enchanted Ender Pearl、48 Mithril、25,000 Coins。", false),
         d("basecamp", "矮人营地", "Dwarven Base Camp", MINE, "warp basecamp", "锻造", "锻造卷轴：1 Flawless Onyx、16 Enchanted Ender Pearl、500,000 Coins。", false),
@@ -69,7 +72,7 @@ public final class DestinationCatalog {
         d("arachne", "阿拉克涅圣所", "Arachne's Sanctuary", SPIDER, "warp arachne", "Spider Tamer 商人", "支付 5,000 Spider Essence 获得史诗卷轴；需要 MVP+ 或以上。", true),
 
         d("end", "末地入口", "The End", END, "warp end", "合成", "末地石收集等级 VIII，解锁并合成卷轴。", false),
-        d("dragons", "龙巢", "Dragon's Nest", END, "warp dragons", "Unstable Dragon 掉落", "击败龙有几率获得史诗卷轴；至少需要 250 Dragon Weight；需要 MVP+。", true),
+        d("dragons", "龙巢", "Dragon's Nest", END, "warp dragons", "Unstable Dragon 掉落", "击败不稳定巨龙有 35% 概率获得史诗卷轴，至少需要 250 Dragon Weight；需要 MVP+。", true),
         d("void", "虚空墓穴", "Void Sepulture", END, "warp void", "合成", "末影人 Slayer 等级 IV，解锁并合成史诗卷轴；需要 MVP+。", true),
 
         d("isle", "猩红群岛", "Crimson Isle", NETHER, "warp isle", "合成", "荧石粉收集等级 IV，解锁并合成卷轴。", false),
@@ -79,8 +82,8 @@ public final class DestinationCatalog {
         notYet("scarleton", "绯红镇", "Scarleton", NETHER, "warp scarleton"),
         notYet("dragontail", "龙尾城", "Dragontail", NETHER, "warp dragontail"),
 
-        d("bayou", "回水沼泽", "Backwater Bayou", FISH, "warp bayou", "Backwater Bayou 章节", "完成 Backwater Bayou Chapters 相关章节进度，获得并使用卷轴。", false),
-        d("lotus", "莲花环礁", "Lotus Atoll", FISH, "warp lotus", "Lotus Atoll 章节", "完成 Lotus Atoll Chapters 相关章节进度，获得并使用卷轴。", false),
+        d("bayou", "回水沼泽", "Backwater Bayou", FISH, "warp bayou", "Backwater Bayou 章节", "完成 Backwater Bayou Chapters 第 2 章获得卷轴。", false),
+        d("lotus", "莲花环礁", "Lotus Atoll", FISH, "warp lotus", "Lotus Atoll 章节", "完成 Lotus Atoll Chapters 第 2 章获得卷轴。", false),
 
         free("jerry", "杰瑞冬日工坊", "Jerry's Workshop", EVENT, "warp jerry", "仅在冬季活动开放（Winter）；会受活动时间和服务器状态限制。", false)
     );

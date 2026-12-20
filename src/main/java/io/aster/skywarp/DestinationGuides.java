@@ -83,8 +83,17 @@ public final class DestinationGuides {
                 "红树林原木收集达到 I 后，消耗 128 根 Mangrove Log 和 16 个 Enchanted Ender Pearl 合成旅行卷轴。",
                 "Mangrove Log Collection I；使用后解锁 /warp murkwater。"));
         m.put("howling", new Guide("Travel_Scroll_to_Howling_Cave", "怪物掉落",
-                "击败 Howling Cave 的怪物可能掉落：Soul of the Alpha（页面显示约 0.05%）、Howling Spirit 与 Pack Spirit（各约 0.025%）。这些掉率可能受 Magic Find 等因素影响。",
-                "史诗卷轴，使用需 MVP+ 或以上；概率以该卷轴 Wiki 页面及服务器更新为准。"));
+                "击败嚎叫洞穴的狼群之灵，有约 0.025%（约 1/4000）的概率掉落该卷轴。这些掉率可能受 Magic Find 等因素影响。",
+                "稀有卷轴，所有玩家均可使用；使用后解锁 /warp howl。"));
+        m.put("soul", new Guide("Travel_Scroll_to_Soul_Cave", "怪物掉落",
+                "击败灵魂洞穴的嚎叫之灵，有约 0.025%（约 1/4000）的概率掉落该卷轴。这些掉率可能受 Magic Find 等因素影响。",
+                "稀有卷轴，所有玩家均可使用；使用后解锁 /warp soul。"));
+        m.put("spirit", new Guide("Travel_Scroll_to_Spirit_Cave", "怪物掉落",
+                "击败幽灵洞窟的荒野之灵，有约 0.025%（约 1/4000）的概率掉落该卷轴。这些掉率可能受 Magic Find 等因素影响。",
+                "稀有卷轴，所有玩家均可使用；使用后解锁 /warp spirit。"));
+        m.put("restless", new Guide("Travel_Scroll_to_Restless_Cave", "怪物掉落",
+                "击败不安洞穴的恶犬幽魂有约 0.05%，击败不安之灵有约 0.025% 的概率掉落该卷轴。这些掉率可能受 Magic Find 等因素影响。",
+                "稀有卷轴，所有玩家均可使用；使用后解锁 /warp restless。"));
         m.put("torrhus", new Guide("Travel_Scroll_to_Torrhus_Canyon", "收集配方合成",
                 "Helix Log 收集达到 I 后，用 512 个 Helix Log 和 16 个 Enchanted Ender Pearl 合成通往 Torrhus Canyon 的卷轴。",
                 "Helix Log Collection I；使用后解锁 /warp torrhus。"));
@@ -94,12 +103,12 @@ public final class DestinationGuides {
         m.put("safari", new Guide("Travel_Scroll_to_Critter_Safari_Entrance", "地区章节奖励",
                 "完成 Torrhus Canyon 的第 III 章，首次获得 Critter Safari Entrance 的旅行卷轴。曾获得后，可在 Rusty 花 50,000 金币再次购买。",
                 "Torrhus Canyon Chapters III；使用后解锁 /warp safari。"));
-        m.put("gold", new Guide("Travel_Scroll_to_the_Gold_Mine", "收集配方合成",
-                "煤炭收集达到 VI 后，使用 16 个 Enchanted Ender Pearl、48 个 Enchanted Iron Ingot、80 个 Enchanted Gold Ingot 合成卷轴。",
-                "Coal Collection VI；使用后解锁 /warp gold。"));
-        m.put("deep", new Guide("Travel_Scroll_to_Deep_Caverns", "收集配方合成",
-                "红石收集达到 V 后，使用 16 个 Enchanted Ender Pearl、48 个 Enchanted Redstone Dust、80 个 Enchanted Lapis Lazuli 合成卷轴。",
-                "Redstone Collection V；使用后解锁 /warp deep。"));
+        m.put("golemforge", new Guide("Travel_Scroll_to_Golemforge", "地区章节奖励",
+                "完成魔像熔炉的第 1 章，可一次性获得通往魔像熔炉的旅行卷轴。曾获得后，可在拉斯蒂处花 10,000 金币再次购买。",
+                "魔像熔炉章节第 1 章；使用后解锁 /warp golemforge，也可用 /warp gold 或 /warp golem。"));
+        m.put("deep", new Guide("Travel_Scroll_to_Deep_Caverns", "地区章节奖励",
+                "完成深层洞穴的第 1 章，即可获得通往深层洞穴的旅行卷轴。",
+                "深层洞穴章节第 1 章；使用后解锁 /warp deep。"));
         m.put("mines", new Guide("Travel_Scroll_to_Dwarven_Mines", "委托",
                 "通往矮人矿山的旅行卷轴可通过达到委托里程碑 IV 首次获得，该里程碑需要累计完成 250 个委托。一旦领取过该卷轴，就可以用 10,000 金币从 Rusty 处反复购买。",
                 "先达到 Mining XII 并完成 Rhys 的前置任务进入矮人矿山，然后完成 250 次委托；消耗卷轴可解锁 /warp mines。"));
